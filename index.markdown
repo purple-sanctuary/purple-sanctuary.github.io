@@ -14,6 +14,16 @@ We'd love to expand our group. To join our mailing list or become a member, plea
 email us at [purple-sanctuary@proton.me](mailto:purple-sanctuary@proton.me).
 You can also follow our Instagram account, [purple.sanctuary.nu](https://www.instagram.com/purple.sanctuary.nu/).
 
+
+<img align="right" src="/assets/melt-ice-flyer.png" alt="Let's Melt ICE. Rally in 2027! Join as we call on Northwestern to protect our campus from ICE. When: Thursday, Jan. 7, 2027 at 4pm. Where: Meet at the sidewalk outside Weber Arch. 4:00pm: Speakers from Purple Sanctuary, Sanctuary Evanston, University Christian Ministry, AAUP, NUGW, and more. 4:30pm: March to Rebecca Crown Center and petition delivery. 5:00pm: Candlelight vigil for those lost to ICE. RSVP Here! (see link on page) Read/sign the petition here! (see link on page). PS. Purple Sanctuary. Website: purple-sanctuary.github.io. Instagram: purple.sanctuary.nu" width="44%" style="padding-left: 4px">
+
+## Melt ICE Rally, 1/7, 4pm, Weber Arch
+
+While ICE and other immigration agencies have continued to enact violence upon our communities, Northwestern has yet to meaningfully recognize the harm and fear caused to our classmates and colleagues. Please join us for a Melt ICE Rally to call on Northwestern to implement policies to protect our campus and those who come here to learn, teach, research, and work.  The rally will take place at Weber Arch on January 7 at 4pm. Afterwards, we will march to Rebecca Crown to deliver a petition of demands to Northwestern, and finish with a vigil to remember those lost to ICE. [RSVP here](https://forms.gle/3JECnssHTPk23XQu8) (optional, but helpful for planning).
+[Read/sign the petition](https://tinyurl.com/nu-ice-petition).
+
+
+
 ## More info
 
 We are encouraging the NU administration
